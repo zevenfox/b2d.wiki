@@ -4,8 +4,37 @@
 
 
 # B2D Venture Platform
-## Use Case 
 
+### Roles & Actions
+
+1. **Guest User**
+   - Can view all the startup companies without registering or logging in.
+   
+2. **Investor**
+   - **Login and Register**: Investors must create an account to invest in startup companies.
+   - **Invest on a Startup Company**: After logging in, investors can choose startups to invest in.
+   - **Await Response**: Once the investment offer is made, the startup company can either accept or decline the deal.
+
+3. **Startup Company**
+   - **Register as a Startup Company**: Startups must sign up and provide necessary information to post funding requests.
+   - **Accept or Decline Investment**: After receiving an investment offer, startups can accept or decline the deal proposed by the investor.
+
+4. **Admin**
+   - **Monitor Deals**: Admins have oversight over the investment process and help manage deal approvals (acceptance or decline).
+
+### Platform Flow
+
+- **Guest Users** can explore startup companies, but further actions (e.g., investments) require login and registration.
+- **Investors** can:
+  - Register on the platform,
+  - Choose startups to invest in,
+  - Await the decision from the startup company.
+- **Startup Companies** can:
+  - Register,
+  - Respond to investment offers (accept or decline).
+- **Admins** play a supervisory role in ensuring the smooth operation of the deal process, especially in managing deal decisions.
+
+## Use Case 
 Use case Number:00001
 * Actor:Guest User
 * Action:View all the Startup Companies
