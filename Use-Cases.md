@@ -62,7 +62,6 @@ Use case Number: 00006
 * Action: View Detailed Startup Profile
 * Description: An Investor can view detailed profiles of startup companies, including their funding request, business plan, team members, and other relevant information to make an informed investment decision.
 
-## Use Case
 Use case Number: 00007
 * Actor: Startup Company
 * Action: Accept or Decline the Deal
